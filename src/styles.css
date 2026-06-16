@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 0; padding: 0; }
+.app header { background:#0d6efd; color:#fff; padding:16px }
+.app main { display:flex; gap:24px; padding:16px }
+.product-list { display:grid; grid-template-columns: repeat(auto-fill,minmax(180px,1fr)); gap:16px; flex:1 }
+.product-card { border:1px solid #eee; padding:12px; border-radius:8px; text-align:center }
+.product-card img { width:100%; height:120px; object-fit:cover; border-radius:4px }
+.product-card .price { font-weight:700 }
+.cart { width:300px; border-left:1px solid #eee; padding-left:16px }
+.cart ul { list-style:none; padding:0 }
+.cart li { display:flex; justify-content:space-between; gap:8px; padding:8px 0 }
+.total { font-weight:700; margin-top:12px }
+@media (max-width:800px){ .app main { flex-direction:column } .cart{ width:auto; border-left:none; padding-left:0 } }
